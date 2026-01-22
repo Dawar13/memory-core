@@ -1,0 +1,12 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Databases
+memory.db
+chroma_store/
+
+# OS
+.DS_Store
+Thumbs.db
